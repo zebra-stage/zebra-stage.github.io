@@ -1,6 +1,6 @@
 # Enabling No Read Event
 
-RFID SDK for Android v26.4.1.1120
+RFID SDK for Android 26.4.1.1120
 
 **Applicable Devices:** RFD40 / RFD90
 
